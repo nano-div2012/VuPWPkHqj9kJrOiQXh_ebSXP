@@ -1,11 +1,34 @@
 <!DOCTYPE html>
-<html>
-<head>
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0">
-    <meta http-equiv="Refresh" content="0; url='https://example.com/'" />
-    <script>window.location.replace("https://example.com/");</script>
-</head>
-<body style="margin:0;padding:0;background-color:#ffffff;display:flex;justify-content:center;align-items:center;height:100vh;font-family:sans-serif;">
-    Redirecting...
-</body>
-</html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b0f1e"><link rel="manifest" href="manifest.json">
+<title>Rehan V8</title><link rel="stylesheet" href="style.css"></head><body>
+<svg style="display:none"><symbol id="sh" viewBox="0 0 64 64"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c5cff"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs><path d="M32 4 8 13v17c0 15 10 25 24 30 14-5 24-15 24-30V13z" fill="url(#g)"/><path d="m22 32 7 7 14-15" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></symbol></svg>
+
+<section id="login" class="scr on">
+<svg class="logo"><use href="#sh"/></svg><h1>Rehan V8</h1><p class="sub">Login aman · data tersimpan otomatis</p>
+<div class="card"><input id="nm" placeholder="Nama"><input id="em" type="email" placeholder="Email">
+<button class="btn" onclick="loginLocal()">Masuk</button></div>
+<button class="btn w" onclick="loginGoogle()">🔐 Masuk dengan Google</button><br><br>
+<button class="btn g" onclick="guest()">👤 Mode Tamu — langsung main</button></section>
+
+<section id="home" class="scr">
+<div class="row"><div class="av" id="av"></div><div><b id="hi"></b><div class="sub" style="text-align:left;margin:0">Rehan V8 · siap dipakai</div></div><button class="btn g" style="width:auto;margin-left:auto;padding:10px 14px" onclick="logout()">Keluar</button></div>
+<div class="grid" style="margin-top:18px">
+<div class="tile" style="--c:#ff3d6e" onclick="go('tt')"><i>🎬</i><b>Download TikTok</b><small>MP4 · MP3 · HD</small></div>
+<div class="tile" style="--c:#7c5cff" onclick="go('ai')"><i>🤖</i><b>Susunan AI</b><small>25 AI + status</small></div>
+<div class="tile" style="--c:#22c55e;grid-column:span 2" onclick="go('mc')"><i>⛏️</i><b>Minecraft Lengkap V2</b><small>Launcher & APK terbaru</small></div></div></section>
+
+<section id="tt" class="scr"><button class="back" onclick="go('home')">← Kembali</button><h1>Download TikTok</h1>
+<div class="card"><input id="tu" placeholder="Tempel link TikTok di sini">
+<div class="grid"><select id="tf"><option value="mp4">MP4 (video)</option><option value="mp3">MP3 (audio)</option></select>
+<select id="tq"><option value="hd">HD</option><option value="sd">Standar</option></select></div>
+<button class="btn" id="tb" onclick="tik()">Ambil & Download</button></div>
+<div id="tr"></div><p class="sub">Catatan: kualitas mengikuti video asli, fps tidak bisa dipaksa naik.</p></section>
+
+<section id="ai" class="scr"><button class="back" onclick="go('home')">← Kembali</button><h1>Susunan AI</h1>
+<div class="chips"><span class="on" onclick="fa('Semua',this)">Semua</span><span onclick="fa('Chat',this)">Chat</span><span onclick="fa('Coding',this)">Coding</span></div><div id="al"></div></section>
+
+<section id="mc" class="scr"><button class="back" onclick="go('home')">← Kembali</button>
+<h1 class="mcT">MINECRAFT</h1><p class="sub">Download Lengkap V2 · Full Terbaru</p><div id="ml"></div></section>
+<div id="toast"></div><script src="app.js"></script></body></html>
